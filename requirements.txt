@@ -1,0 +1,26 @@
+# UI & Environment
+streamlit
+python-dotenv
+
+# Audio Ingestion (YouTube) & Local Whisper Transcription / Translation
+yt-dlp[default]
+deno
+openai-whisper
+# faster-whisper  # Optional: up to 4x faster & lower RAM on CPU than openai-whisper
+torch
+
+# LangChain LCEL & Free LLM API Providers (keep the one you use, or both)
+langchain-core
+langchain-text-splitters
+langchain-groq
+langchain-google-genai
+pydantic
+
+# RAG Pipeline (ChromaDB + Local HuggingFace Embeddings)
+langchain-chroma
+chromadb
+langchain-huggingface[full]
+sentence-transformers
+
+# Export to PDF (TXT export uses built-in Python)
+fpdf2
