@@ -1,0 +1,40 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded videos and files
+uploads/
+videos/
+*.mp4
+*.mov
+*.avi
+
+# Temporary files
+temp/
+tmp/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# few more files
+readme_sample2.txt
+readme_sample.md
+test.py
+vector_db/
+audio_downloads/
